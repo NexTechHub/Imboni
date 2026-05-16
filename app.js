@@ -18,8 +18,8 @@ const news_routes = require('./routes/news_routes');
 
 app.use('/api/authors', author_routes);
 app.use('/api/admins/', admin_routes);
-app.use('/api/comments/', comment_routes);
-app.use('/api/gallery/', gallery_routes);
+//app.use('/api/comments/', comment_routes);
+//app.use('/api/gallery/', gallery_routes);
 app.use('/api/news/', news_routes);
 
 app.listen(port, () => { console.log(`Server is running on port ${port}`);});

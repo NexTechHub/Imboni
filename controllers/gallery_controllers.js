@@ -1,4 +1,4 @@
-const pool = require('../config/db');
+/*const pool = require('../config/db');
 const supabase = require('../config/supabase');
 
 const { v4: uuidv4 } = require('uuid');
@@ -76,4 +76,4 @@ const create_gallery = async (req, res) => {
 
 module.exports = {
     create_gallery
-};
+};*/
